@@ -1,0 +1,327 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Figtree', sans-serif;
+}
+html{
+    font-size: 62.5%;
+    scroll-padding-top:80px;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: rgb(48, 48, 48);
+    color: #D5FAFB;
+}
+header{
+    margin-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    display: flex;
+    background-color: transparent;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100; 
+}
+.logo{
+    font-size: 3.2rem;
+    color: #3b8b82;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.logo:hover{
+    transform: scale(1.1);
+}
+nav a{
+    font-size: 1.8rem;
+    color: #D5FAFB;
+    margin-left: 4rem;
+    font-weight: 400;
+    border-bottom: 2px solid transparent;
+}
+nav a:hover,
+nav a.active{
+    color: #3b8b82;
+    border-bottom: 3px solid rgb(23, 111, 138);
+}
+section{
+    min-height: 100vh;
+    padding: 5rem 9% 5rem;
+}
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    background-color: rgb(48, 48, 48);
+}
+.home .home-content h1{
+    font-size: 5rem;
+    font-weight: 700;
+    line-height: 1.3;
+
+}
+span{
+    color: #3b8b82;
+}
+.home-content h3{
+    font-size: 3rem;
+    font-weight: 600;
+}
+.home-content p{
+    font-size: 1.8rem
+}
+.home-img img{
+    position: relative;
+    width: 48vh;
+    border-radius:50%;
+    border: 5px solid #3b8b82;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.home-img img:hover{
+    transform: scale(1.1);
+}
+.home .social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    background-color: transparent;
+    border: 0.2rem solid #3b8b82;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    width: 4rem;
+    height: 4rem;
+    color: #3b8b82;
+    transition: 0.3s ease;
+}
+.social-icons a:hover{
+    color:rgb(48, 48, 48);
+    transform: scale(1.3) translateY(-5px);
+    background-color: #3b8b82;
+    box-shadow: 0 0 25px #3b8b82;
+}
+.btn{
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color:rgb(48, 48, 48);
+    border: 0.2rem solid #3b8b82;
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color:#118c91;
+    letter-spacing: 0.3rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.btn:hover{
+    color:rgb(48, 48, 48);
+    transform: scale3d(1.3);
+    background-color: #3b8b82;
+    box-shadow: 0 0 25px #3b8b82;
+}
+.typing-text{
+    font-size: 34px;
+    font-weight: 600;
+    min-width: 280px;
+
+}
+.typing-text span{
+    position: relative;
+}
+.typing-text span::before{
+    content: "";
+    color:#3b8b82;
+    animation: words 20s infinite;
+}
+.typing-text span::after{
+    content: "";
+    background-color: transparent;
+    position: absolute;
+    width: calc(100%+8px);
+    height: 100%;
+    border-left: 3px solid rgb(48, 48, 48);
+    animation: cursor 0.6s infinite;
+
+}
+@keyframes cursor{
+    to{
+        border-left: 3px solid #3b8b82;
+    }
+}
+@keyframes words{
+    0%, 20%{
+        content: " Economista";
+    }
+    21%, 40%{
+        content: " Analista Econômica";
+    }
+    41%, 60%{
+        content: " Diretora Financeira";
+    }
+    61%,80%{
+        content: " Estudante de Geopolítica";
+    }
+    81%,100%{
+        content: " GMF no Ministério da Fazenda";
+    }
+}
+@media (max-width: 995px){
+    nav{
+        position: absolute;
+        display: none;
+        top: 0;
+        right: 0;
+        border-left: 3px solid #3b8b82;
+        border-bottom: 3px solid #3b8b82;
+        border-bottom-left-radius: 2rem;
+        padding: 1rem;
+        background-color: rgb(48, 48, 48);
+        border-top: 0.1rem solid #3b8b82;
+
+    }
+nav.active{
+    display: block;
+}    
+
+nav a{
+    display: block;
+    font-size: 2rem;
+    margin: 3rem 0;
+}
+nav a:hover,
+nav a.active{
+    padding: 1rem;
+    border-bottom: 0.5rem solid #3b8b82;
+
+}
+}
+@media (max-width: 1000px){
+    .home{
+        gap: 4rem;
+    }
+}
+@media (max-width: 995px){
+    .home{
+        flex-direction: column;
+        margin: 5rem 4rem;
+    }
+    .home .home-content h3{
+        font-size: 2.5rem;
+    }
+    .home-content h1{
+        font-size: 4rem;
+    }
+    .home-img img{
+        width: 70vh;
+        margin-top: 4rem;
+
+    }
+}
+/*ocultar checkbox*/
+.menu-toggle{
+    display: none;
+}
+/*icone hamburger*/
+.menu-icon{
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+    z-index: 101;
+}
+.menu-icon span{
+    display: block;
+    height: 4px;
+    background-color: #3b8b82;
+    border-radius: 2px;
+}
+/*exibir menu hamburger em telas menores (celular etc)*/
+@media (max-width: 995px){
+    .menu-icon{
+        display: flex;
+    }
+    #menu-toggle:checked ~ nav{
+        display: block;
+    }
+}
+/*class identifica para estilizar várias sessões-- id faz redirecionamento(apenas um nome) e estilização específica*/
+
+.blocos h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+    border-left: 5px solid #3b8b82;
+    padding-left: 15px;
+    color: #3b8b82;
+}
+.blocos p{
+    font-size: 18px;
+   
+    color: #D5FAFB;
+}
+form input{
+    position: relative;
+    margin: 30px 0;
+    border-bottom: 2px solid #8b1253;
+    height: 28px;
+    width: 400px;
+    background: transparent;
+}
+form label{
+    font-size: 15px;
+    color: #d8cbd5;
+ 
+}
+form textarea{
+    position: relative;
+    margin: 30px 0;
+    border-bottom: 2px solid #8b1253;
+    height: 28px;
+    width: 400px;
+    background: transparent;  
+}
+h4{
+    font-size: 18px;
+    color: #d8cbd5;
+}
+ 
+form div{
+    font-size: 15px;
+    color: #d8cbd5;
+}
+button{
+    position: absolute;
+    width: 400px;
+    height: 40px;
+    transition: 0.6s ease;
+    font-size: 16px;
+    color: #571739;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+}
+button:hover{
+    transform: scale3d(1.3);
+    background-color: #e2e2e2;
+    box-shadow: 0 0 25px #a845b1;;
+}
+form ::placeholder{
+    color: #883864;
+}
+
